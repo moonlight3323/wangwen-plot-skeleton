@@ -1,0 +1,5 @@
+# wangwen-plot-skeleton 依赖
+#
+# 只有 scripts/new_workbook.py（生成 xlsx 工作表）需要第三方库；
+# 其余脚本（install.py / validate_skill.py）仅用标准库。
+openpyxl>=3.0
